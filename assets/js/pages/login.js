@@ -8,9 +8,14 @@
 
   const LOGIN_TRANSLATIONS = {
     vi: {
-      heroTitle: "Trung tâm Điều hành Thông minh (IOC)",
+      heroTitle: "Hệ thống Quản lý Tập trung Camera",
       heroDesc:
-        "Giám sát, phân tích và điều phối vận hành Khu Công Nghiệp theo thời gian thực trên một nền tảng duy nhất.",
+        "Giám sát Camera tập trung theo thời gian thực trên nền tảng duy nhất",
+      feat1: "Dashboard",
+      feat2: "Camera",
+      feat3: "Giám sát liên tục",
+      feat4: "Phát lại, trích xuất video",
+      feat5: "Cảnh báo mất kết nối",
       formTitle: "Đăng nhập hệ thống",
       formSub: "Nhập thông tin tài khoản được cấp để tiếp tục.",
       usernameLabel: "Tài khoản",
@@ -34,9 +39,14 @@
       demoOtpSent: "Đã gửi yêu cầu khôi phục mật khẩu (chế độ giao diện mẫu).",
     },
     en: {
-      heroTitle: "Smart Operations Center",
+      heroTitle: "Centralized Camera Management System",
       heroDesc:
-        "Monitor, analyze, and coordinate Industrial Park operations in real time, on a single platform.",
+        "Monitor cameras centrally in real time on a single platform",
+      feat1: "Dashboard",
+      feat2: "Camera",
+      feat3: "Continuous monitoring",
+      feat4: "Playback & video export",
+      feat5: "Disconnection alerts",
       formTitle: "Sign in",
       formSub: "Enter your assigned account credentials to continue.",
       usernameLabel: "Username",
