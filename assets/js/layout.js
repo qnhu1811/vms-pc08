@@ -78,6 +78,18 @@
         syncLabel();
       });
     }
+
+    // Logout action -> return to login page
+    document.querySelectorAll("[data-logout], #logoutBtn").forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        e.preventDefault();
+        sessionStorage.removeItem("ioc_logged_in");
+        const target = window.location.pathname.indexOf("/pages/") !== -1
+          ? "../login.html"
+          : "login.html";
+        window.location.href = target;
+      });
+    });
   }
 
   window.IOCLayout = { init: init };
