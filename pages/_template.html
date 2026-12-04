@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi-VN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IOC Platform — Page Template</title>
+    <link rel="icon" type="image/png" href="../assets/images/logo.png" />
+
+    <!-- Local Inter Font & Shared CSS Foundation -->
+    <link rel="stylesheet" href="../assets/fonts/inter.css" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <!-- Add page-specific stylesheet below, e.g.:
+    <link rel="stylesheet" href="../assets/css/pages/dashboard.css" />
+    -->
+  </head>
+  <body>
+    <!-- Optional shared top controls (Language + Theme) -->
+    <div style="position: fixed; top: 20px; right: 20px; display: flex; gap: 8px; z-index: 40">
+      <div class="langsw" id="langSwitch" role="group" aria-label="Language switch">
+        <button type="button" data-lang="vi" class="on" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </div>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle theme"></button>
+    </div>
+
+    <main style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 40px">
+      <h1 data-i18n="pageTitle" style="font-size: 28px; margin-bottom: 12px">Trang mẫu IOC</h1>
+      <p data-i18n="pageDesc" style="color: var(--mu)">
+        Sao chép file này để tạo trang mới (Dashboard, Giám sát trực tiếp, Thiết bị...).
+      </p>
+    </main>
+
+    <!-- Shared Scripts -->
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/i18n.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        window.IOCTheme.init();
+        window.IOCI18n.init({
+          vi: {
+            pageTitle: "Trang mẫu IOC",
+            pageDesc: "Sao chép file này để tạo trang mới (Dashboard, Giám sát trực tiếp, Thiết bị...).",
+          },
+          en: {
+            pageTitle: "IOC Page Template",
+            pageDesc: "Duplicate this file to build new pages (Dashboard, Live Monitoring, Devices...).",
+          },
+        });
+      });
+    </script>
+  </body>
+</html>

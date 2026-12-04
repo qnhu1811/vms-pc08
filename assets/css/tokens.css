@@ -1,0 +1,100 @@
+/* ==========================================================================
+   Design Tokens — Shared theme variables across all pages (Light & Dark)
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  /* Brand colors */
+  --ink: #0044a4;
+  --amber: #f6931d;
+  --danger: #ef4444;
+  --brand-primary: #0284c7;
+  --brand-primary-hover: #0065a8;
+  --brand-primary-bg: rgba(2, 132, 199, 0.1);
+
+  /* Login & base surfaces */
+  --bg: #eef2f8;
+  --panel: #ffffff;
+  --panel2: #f5f8fc;
+  --bd: #dde5f1;
+  --bd2: #b7c6de;
+
+  /* App shell & dashboard surfaces */
+  --app-bg: #f8fafc;
+  --app-panel: #ffffff;
+  --app-surface: #f8fafc;
+  --app-hover: #f1f5f9;
+  --app-border: #e2e8f0;
+  --app-card-border: rgba(226, 232, 240, 0.85);
+  --app-divider: #f1f5f9;
+  --app-tx: #0f172a;
+  --app-tx-2: #334155;
+  --app-mu: #64748b;
+  --app-dim: #94a3b8;
+
+  /* Text */
+  --tx: #17233c;
+  --mu: #4a5d80;
+  --dim: #5b6d90;
+  --link: #0044a4;
+
+  /* Floating controls (language switcher & theme button) */
+  --pill-bg: rgba(255, 255, 255, 0.8);
+  --pill-bd: rgba(0, 68, 164, 0.16);
+  --pill-shadow: 0 6px 20px rgba(20, 40, 80, 0.1);
+  --pill-active-bg: rgba(0, 68, 164, 0.12);
+  --pill-active-tx: #0044a4;
+  --theme-hover-tx: #0044a4;
+
+  /* Login brand panel overlays */
+  --photo-filter: grayscale(0.15) brightness(0.92) contrast(1.05) saturate(1.05);
+  --scrim: linear-gradient(90deg, #eef2f8f7, #eef2f8e0 48%, #eef2f866);
+  --trace-stroke: #2a6fc4;
+
+  /* Layout & Typography */
+  --sidebar-w: 220px;
+  --sidebar-collapsed-w: 68px;
+  --header-h: 64px;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --radius-sm: 4px;
+  --radius-md: 9px;
+  --radius-lg: 16px;
+  --radius-pill: 99px;
+}
+
+[data-theme="dark"] {
+  --bg: #0a0f1a;
+  --panel: #111a2c;
+  --panel2: #0d1524;
+  --bd: #1e2b45;
+  --bd2: #2b3c63;
+
+  --app-bg: #020617;
+  --app-panel: #0f172a;
+  --app-surface: #1e293b;
+  --app-hover: #1e293b;
+  --app-border: #1e293b;
+  --app-card-border: #1e293b;
+  --app-divider: #1e293b;
+  --app-tx: #f8fafc;
+  --app-tx-2: #cbd5e1;
+  --app-mu: #94a3b8;
+  --app-dim: #64748b;
+
+  --tx: #e8eefb;
+  --mu: #93a7cc;
+  --dim: #7e90b4;
+  --link: #7fb6ff;
+
+  --pill-bg: rgba(10, 15, 26, 0.55);
+  --pill-bd: rgba(255, 255, 255, 0.16);
+  --pill-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  --pill-active-bg: rgba(255, 255, 255, 0.16);
+  --pill-active-tx: #eaf1ff;
+  --theme-hover-tx: #f6931d;
+
+  --photo-filter: grayscale(0.3) brightness(0.46) contrast(1.14) saturate(1.15);
+  --scrim: linear-gradient(90deg, #080c16f2, #080c16d1 48%, #080c1659);
+  --trace-stroke: #0044a4;
+}

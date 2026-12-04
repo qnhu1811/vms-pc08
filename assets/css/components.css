@@ -1,0 +1,368 @@
+/* ==========================================================================
+   Shared Components — Reusable UI primitives for Login & future pages
+   ========================================================================== */
+
+/* Form Fields */
+.fld {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.fld .label-text {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--dim);
+}
+
+.input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.fld input {
+  width: 100%;
+  height: 48px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--bd);
+  background: var(--panel);
+  color: var(--tx);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.3;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.2s ease;
+}
+
+.fld input.has-suffix {
+  padding-right: 44px;
+}
+
+.fld input::placeholder {
+  color: var(--dim);
+  opacity: 0.78;
+}
+
+.fld input:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px rgba(0, 68, 164, 0.14);
+}
+
+.input-icon-btn {
+  position: absolute;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: none;
+  background: transparent;
+  color: var(--mu);
+  border-radius: var(--radius-sm);
+  transition: color 0.15s ease;
+}
+
+.input-icon-btn:hover {
+  color: var(--tx);
+}
+
+/* Custom Checkbox */
+.chk {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--mu);
+  cursor: pointer;
+  user-select: none;
+}
+
+.atin-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  flex-shrink: 0;
+  border: 1.5px solid var(--bd2);
+  border-radius: var(--radius-sm);
+  background-color: var(--panel);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.atin-checkbox:hover {
+  border-color: var(--amber);
+}
+
+.atin-checkbox:checked {
+  background-color: var(--amber);
+  border-color: var(--amber);
+  box-shadow: 0 1px 3px rgba(246, 147, 29, 0.35);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='3.5 8.5 6.5 11.5 12.5 4.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 14px 14px;
+}
+
+.atin-checkbox:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(246, 147, 29, 0.25);
+}
+
+/* Primary & Secondary Buttons */
+.cta {
+  width: 100%;
+  height: 48px;
+  padding: 0 16px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg, var(--ink), var(--amber));
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 8px 22px rgba(246, 147, 29, 0.26);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.cta:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(0, 68, 164, 0.42);
+}
+
+.cta:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.cta:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  height: 44px;
+  padding: 0 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--bd2);
+  background: var(--panel2);
+  color: var(--tx);
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--ink);
+}
+
+/* Link Button */
+.lnk {
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: var(--link);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.lnk:hover {
+  text-decoration: underline;
+}
+
+/* Top-Right Language & Theme Controls */
+.langsw {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-bd);
+  box-shadow: var(--pill-shadow);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.langsw button {
+  border: none;
+  background: transparent;
+  color: var(--dim);
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.langsw button.on {
+  background: var(--pill-active-bg);
+  color: var(--pill-active-tx);
+}
+
+.theme-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-bd);
+  box-shadow: var(--pill-shadow);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--pill-active-tx);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.theme-btn:hover {
+  background: var(--pill-active-bg);
+  color: var(--theme-hover-tx);
+}
+
+/* Alert Box */
+.login-alert {
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.login-alert[hidden] {
+  display: none;
+}
+
+.login-alert-error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: var(--danger);
+}
+
+.login-alert-success {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #10b981;
+}
+
+/* Modal */
+.atin-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(10, 15, 26, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.atin-modal-overlay[hidden] {
+  display: none;
+}
+
+.atin-modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  border: 1px solid var(--bd);
+  box-shadow: 0 20px 50px rgba(8, 12, 22, 0.3);
+}
+
+.atin-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--mu);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.atin-modal-close:hover {
+  background: var(--panel2);
+  color: var(--tx);
+}
+
+.atin-modal-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--tx);
+  margin-bottom: 8px;
+}
+
+.atin-modal-sub {
+  font-size: 15px;
+  color: var(--mu);
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.atin-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.atin-modal-actions .cta {
+  width: auto;
+  height: 44px;
+  padding: 0 18px;
+  font-size: 15px;
+}
+
+/* Spinner */
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .langsw button {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .theme-btn {
+    width: 33px;
+    height: 33px;
+  }
+}

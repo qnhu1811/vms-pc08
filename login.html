@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi-VN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IOC Platform</title>
+    <link rel="icon" type="image/png" href="assets/images/logo.png" />
+
+    <!-- Local Inter Font & Shared CSS Foundation -->
+    <link rel="stylesheet" href="assets/fonts/inter.css" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <!-- Page-specific CSS -->
+    <link rel="stylesheet" href="assets/css/pages/login.css" />
+  </head>
+  <body>
+    <!-- Top-right Language & Theme Controls -->
+    <div class="top-actions">
+      <div class="langsw" id="langSwitch" role="group" aria-label="Language switch">
+        <button type="button" data-lang="vi" class="on" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </div>
+      <button
+        type="button"
+        class="theme-btn"
+        id="themeToggle"
+        aria-label="Chuyển sang giao diện Tối"
+        title="Chuyển sang giao diện Tối"
+      >
+        <span class="ioc-icon ioc-icon-md icon-moon" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <main class="atin-login-page">
+      <div class="wrap">
+        <!-- Left Brand Showcase -->
+        <section class="brand" aria-label="Giới thiệu hệ thống">
+          <div class="photo" aria-hidden="true"></div>
+          <div class="scrim" aria-hidden="true"></div>
+          <div class="grid" aria-hidden="true"></div>
+
+          <div class="pitch">
+            <h1 data-i18n="heroTitle">Trung tâm Điều hành Thông minh (IOC)</h1>
+            <p data-i18n="heroDesc">
+              Giám sát, phân tích và điều phối vận hành Khu Công Nghiệp theo thời gian thực trên một nền tảng duy nhất.
+            </p>
+            <ul class="feat">
+              <li>Dashboard IOC</li>
+              <li>Giám sát Camera</li>
+              <li>IoT môi trường</li>
+              <li>Quy trình xử lý (SOP)</li>
+              <li>Giám sát liên tục 24/7</li>
+            </ul>
+          </div>
+
+          <svg class="trace" viewBox="0 0 340 340" aria-hidden="true">
+            <path d="M40 300 H120 L150 270 H260"></path>
+            <path d="M40 260 H80 L110 230"></path>
+            <path d="M300 40 V120 L270 150 V260"></path>
+            <circle cx="150" cy="270" r="5"></circle>
+            <circle cx="110" cy="230" r="4"></circle>
+            <circle cx="270" cy="150" r="5"></circle>
+          </svg>
+        </section>
+
+        <!-- Right Login Form -->
+        <section class="side">
+          <form class="atin-login-form" id="loginForm" novalidate>
+            <h2 data-i18n="formTitle">Đăng nhập hệ thống</h2>
+            <p class="sub" data-i18n="formSub">Nhập thông tin tài khoản được cấp để tiếp tục.</p>
+
+            <div class="login-alert" id="loginAlert" role="alert" hidden></div>
+
+            <label class="fld" for="username">
+              <span class="label-text" data-i18n="usernameLabel">Tài khoản</span>
+              <input
+                id="username"
+                name="username"
+                type="text"
+                autocomplete="username"
+                placeholder="Nhập tên đăng nhập hoặc email"
+                data-i18n-placeholder="usernamePlaceholder"
+                required
+              />
+            </label>
+
+            <label class="fld" for="password">
+              <span class="label-text" data-i18n="passwordLabel">Mật khẩu</span>
+              <div class="input-wrap">
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  class="has-suffix"
+                  autocomplete="current-password"
+                  placeholder="Nhập mật khẩu"
+                  data-i18n-placeholder="passwordPlaceholder"
+                  required
+                />
+                <button
+                  type="button"
+                  class="input-icon-btn"
+                  id="togglePassword"
+                  aria-label="Ẩn hiện mật khẩu"
+                  data-i18n-aria="togglePasswordAria"
+                >
+                  <span class="ioc-icon icon-eye" aria-hidden="true"></span>
+                </button>
+              </div>
+            </label>
+
+            <div class="row">
+              <label class="chk" for="rememberMe">
+                <input type="checkbox" id="rememberMe" name="rememberMe" class="atin-checkbox" />
+                <span data-i18n="rememberMe">Ghi nhớ đăng nhập</span>
+              </label>
+              <button type="button" class="lnk" id="forgotPasswordBtn" data-i18n="forgotPassword">
+                Quên mật khẩu?
+              </button>
+            </div>
+
+            <button type="submit" class="cta" id="loginSubmitBtn" data-i18n="submitBtn">
+              Đăng nhập
+            </button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <!-- Forgot Password Modal -->
+    <div
+      class="atin-modal-overlay"
+      id="forgotModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="forgotModalTitle"
+      hidden
+    >
+      <div class="atin-modal-card">
+        <button
+          type="button"
+          class="atin-modal-close"
+          id="closeForgotModal"
+          aria-label="Đóng"
+          data-i18n-aria="closeModalAria"
+        >
+          <span class="ioc-icon icon-x" aria-hidden="true"></span>
+        </button>
+
+        <h3 id="forgotModalTitle" data-i18n="forgotTitle">Khôi phục Mật khẩu</h3>
+        <p class="atin-modal-sub" data-i18n="forgotSub">Nhập Email để nhận mã xác thực OTP</p>
+
+        <div class="login-alert" id="forgotAlert" role="alert" hidden></div>
+
+        <form id="forgotForm" novalidate>
+          <label class="fld" for="forgotAccount">
+            <span class="label-text" data-i18n="forgotLabel">Email / Tên đăng nhập</span>
+            <input
+              id="forgotAccount"
+              name="forgotAccount"
+              type="text"
+              placeholder="Nhập email hoặc tên đăng nhập..."
+              data-i18n-placeholder="forgotPlaceholder"
+              required
+            />
+          </label>
+
+          <div class="atin-modal-actions">
+            <button type="button" class="btn-secondary" id="cancelForgotModal" data-i18n="cancelBtn">
+              Hủy
+            </button>
+            <button type="submit" class="cta" data-i18n="sendOtpBtn">Gửi mã OTP qua Email</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Shared & Page Scripts -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/pages/login.js"></script>
+  </body>
+</html>

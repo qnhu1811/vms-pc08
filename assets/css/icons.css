@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Shared Icon System — Uses SVG files from assets/icons/ via CSS mask-image
+   ========================================================================== */
+
+.ioc-icon {
+  display: inline-block;
+  width: var(--icon-size, 18px);
+  height: var(--icon-size, 18px);
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask-image: var(--icon-url);
+  mask-image: var(--icon-url);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.ioc-icon-xs { --icon-size: 12px; }
+.ioc-icon-sm { --icon-size: 14px; }
+.ioc-icon-md { --icon-size: 16px; }
+.ioc-icon-lg { --icon-size: 20px; }
+.ioc-icon-xl { --icon-size: 32px; }
+
+.ioc-icon-spin {
+  animation: ioc-spin 1s linear infinite;
+}
+
+@keyframes ioc-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.icon-activity { --icon-url: url("../icons/activity.svg"); }
+.icon-bell { --icon-url: url("../icons/bell.svg"); }
+.icon-building2 { --icon-url: url("../icons/building2.svg"); }
+.icon-camera { --icon-url: url("../icons/camera.svg"); }
+.icon-chevron-down { --icon-url: url("../icons/chevron-down.svg"); }
+.icon-chevron-right { --icon-url: url("../icons/chevron-right.svg"); }
+.icon-chevrons-left { --icon-url: url("../icons/chevrons-left.svg"); }
+.icon-eye { --icon-url: url("../icons/eye.svg"); }
+.icon-eye-off { --icon-url: url("../icons/eye-off.svg"); }
+.icon-file-text { --icon-url: url("../icons/file-text.svg"); }
+.icon-git-branch { --icon-url: url("../icons/git-branch.svg"); }
+.icon-hard-drive { --icon-url: url("../icons/hard-drive.svg"); }
+.icon-help-circle { --icon-url: url("../icons/help-circle.svg"); }
+.icon-layout-dashboard { --icon-url: url("../icons/layout-dashboard.svg"); }
+.icon-loader { --icon-url: url("../icons/loader.svg"); }
+.icon-log-out { --icon-url: url("../icons/log-out.svg"); }
+.icon-map { --icon-url: url("../icons/map.svg"); }
+.icon-menu { --icon-url: url("../icons/menu.svg"); }
+.icon-minus { --icon-url: url("../icons/minus.svg"); }
+.icon-monitor { --icon-url: url("../icons/monitor.svg"); }
+.icon-moon { --icon-url: url("../icons/moon.svg"); }
+.icon-network { --icon-url: url("../icons/network.svg"); }
+.icon-play-circle { --icon-url: url("../icons/play-circle.svg"); }
+.icon-plus { --icon-url: url("../icons/plus.svg"); }
+.icon-refresh-cw { --icon-url: url("../icons/refresh-cw.svg"); }
+.icon-settings { --icon-url: url("../icons/settings.svg"); }
+.icon-sun { --icon-url: url("../icons/sun.svg"); }
+.icon-wifi { --icon-url: url("../icons/wifi.svg"); }
+.icon-wifi-off { --icon-url: url("../icons/wifi-off.svg"); }
+.icon-x { --icon-url: url("../icons/x.svg"); }
